@@ -1,0 +1,96 @@
+# Confidential research data
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Research outputs potentially containing student data
+reports/private/
+evaluation/results/private/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+.databrickscfg
+.databricks/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# LaTeX generated files
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Confidential synthetic data research assets
+models/synthetic/
+data/processed/synthetic/
+reports/private/synthetic/
+*:Zone.Identifier
+
+# Confidential research archives
+tvae_colab_results.zip
+/research/manuscript/
+/research/manuscript_arxiv/
+/databricks_app/.env
+
+/archive/suspended/
+
+# Private research assets pending publication review
+/notebooks/
+/research/
+/src/synthetic/
+/src/generate_synthetic_dataset.py
+/src/generate_manuscript_figures.py
+
+# Raw evaluation artifacts pending review
+/evaluation/conversations/
+/evaluation/native_benchmark/run_01/raw/
+/evaluation/native_benchmark/run_01/extracted/
+/evaluation/extracted_responses/
+/evaluation/prepared/
+
+# Synthetic datasets: only independent demo data allowed
+/data/synthetic/*
+!/data/synthetic/.gitkeep
+!/data/synthetic/demo/
+!/data/synthetic/demo/**
+
+# Local application configuration
+/databricks_app/.streamlit/secrets.toml
+/databricks_app/.env*
+!/databricks_app/.env.example
+
+# Unpublished scientific evaluation
+/evaluation/
+
+# Private institutional research documentation
+/docs/private/
+/src/profile_dataset.py
+
+# Scientific evaluation pipelines pending publication
+/src/analyze_external_judge.py
+/src/analyze_native_benchmark.py
+/src/extract_genie_responses.py
+/src/extract_native_benchmark.py
+/src/generate_benchmark_references.py
+/src/generate_experimental_design.py
+/src/generate_reliability_framework.py
+/src/prepare_evaluation_dataset.py

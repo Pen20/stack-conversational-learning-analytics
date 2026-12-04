@@ -1,0 +1,89 @@
+{
+  "dataset_name": "STACK Artificial Demo Dataset",
+  "dataset_type": "independent_artificial_simulation",
+  "version": "1.0.0",
+  "random_seed": 42,
+  "students": 500,
+  "questions": 6,
+  "records": 3000,
+  "full_credit_records": 412,
+  "below_full_credit_records": 2588,
+  "contains_real_student_data": false,
+  "trained_on_real_data": false,
+  "question_parameters": {
+    "Q. 1": {
+      "topic": "Linear equations",
+      "difficulty": -0.8,
+      "error_weights": [
+        0.1,
+        0.35,
+        0.25,
+        0.2,
+        0.1
+      ]
+    },
+    "Q. 2": {
+      "topic": "Distance between points",
+      "difficulty": -0.3,
+      "error_weights": [
+        0.05,
+        0.2,
+        0.3,
+        0.35,
+        0.1
+      ]
+    },
+    "Q. 3": {
+      "topic": "Equation of a circle",
+      "difficulty": 0.2,
+      "error_weights": [
+        0.05,
+        0.3,
+        0.35,
+        0.2,
+        0.1
+      ]
+    },
+    "Q. 4": {
+      "topic": "Intersection of curves",
+      "difficulty": 1.0,
+      "error_weights": [
+        0.05,
+        0.25,
+        0.4,
+        0.25,
+        0.05
+      ]
+    },
+    "Q. 5": {
+      "topic": "Parametric equations",
+      "difficulty": 0.6,
+      "error_weights": [
+        0.1,
+        0.25,
+        0.35,
+        0.15,
+        0.15
+      ]
+    },
+    "Q. 6": {
+      "topic": "Coordinate transformations",
+      "difficulty": 0.4,
+      "error_weights": [
+        0.05,
+        0.2,
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "error_categories": [
+    "reading_error",
+    "comprehension_error",
+    "transformation_error",
+    "process_skill_error",
+    "encoding_error"
+  ],
+  "intended_use": "Databricks architecture demonstration and conversational analytics evaluation"
+}

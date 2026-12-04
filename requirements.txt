@@ -1,0 +1,17 @@
+pandas
+numpy
+openpyxl
+pyarrow
+matplotlib
+jupyterlab
+ipykernel
+pytest
+databricks-sdk
+databricks-sql-connector
+python-dotenv
+
+# Synthetic data generation and evaluation
+sdv==2.2.0
+sdmetrics==0.33.1
+scipy==1.18.1
+scikit-learn==1.9.1

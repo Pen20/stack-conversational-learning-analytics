@@ -1,0 +1,19 @@
+{
+    "dataset_name": "STACK Illustrative Mathematical Diagnostics",
+    "total_cases": 30,
+    "total_questions": 6,
+    "total_categories": 5,
+    "contains_real_student_data": false,
+    "trained_on_confidential_data": false,
+    "linked_to_assessment_responses": false,
+    "annotation_source": "LLM-authored illustrative cases",
+    "expert_validation": "pending",
+    "purpose": "Conversational diagnostic analytics demonstration",
+    "limitations": [
+        "Cases are fictional and independently authored.",
+        "Newman categories are illustrative hypotheses.",
+        "Cases are not linked to simulated student responses.",
+        "Cases cannot establish real student misconceptions.",
+        "Expert mathematical and pedagogical review is pending."
+    ]
+}
